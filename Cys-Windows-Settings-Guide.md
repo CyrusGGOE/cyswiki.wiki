@@ -1,50 +1,9 @@
 This will cover the:
 1. **Windows Settings App Settings**
 
+# Table of contents
 
-## Table Of Contents
-1. [[#Windows Settings App Settings]]
-  - [[#System Settings]]
-    - [[#1. Display Settings.]]
-    - [[#2. Sound Settings]]
-    - [[#3. Notifications Settings]]
-    - [[#4. Power and Battery]]
-    - [[#5. Storage Settings]]
-    - [[#6. Nearby Sharing (Or Shared Experiences)]]
-    - [[#7. Multitasking]]
-    - [[#8. Clipboard History]]
-    - [[#9. Remote Desktop]]
-  - [[#Bluetooth & Devices Settings]]
-    - [[#1. Bluetooth]]
-    - [[#2. Printers & Scanners]]
-    - [[#3. Mouse]]
-  - [[#Personalization Settings]]
-    - [[#1. Background]]
-    - [[#2. Colours or Colors]]
-    - [[#3. Dynamic Lighting]]
-    - [[#4. Start]]
-    - [[#5. Taskbar]]
-  - [[#Apps Settings]]
-    - [[#1. Installed Apps]]
-    - [[#2. Startup Apps]]
-    - [[#3. Offline Maps]]
-  - [[#Gaming Settings]]
-    - [[#1. Game Mode]]
-    - [[#2. Xbox Game Bar]]
-    - [[#3. Captures]]
-  - [[#Privacy and Security Settings]]
-    - [[#1. Main Privacy]]
-      - [[#1. Find My Device]]
-      - [[#2. Device Encryption]]
-      - [[#3. Windows Permissons]]
-    - [[#2. App Permissons]]
-  - [[#Windows Update]]
-    - [[#1. Windows Update]]
-    - [[#2. Delivery Optimizations]]
-  - [[#Accessibility Settings]]
-    - [[#1. Visual Effects]]
-    - [[#2. Narrator]]
-  - [[#Summary Of Windows Settings]]
+Check out the right.
 
 # Windows Settings App Settings
 
